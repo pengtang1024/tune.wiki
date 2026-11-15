@@ -1,6 +1,19 @@
 # 关键类与函数
 
+> 状态：设计（已实施） · 适用版本 1.32.0 · 最后核对 2026-11-15
+>
 > 按「入口 → 状态机 → 服务接口 → 领域模型」组织。方法只列公开 API，完整签名以代码为准。
+
+## 目录
+
+- [入口与启动](#入口与启动)
+- [播放状态机](#播放状态机)
+- [音乐库](#音乐库)
+- [其余 feature controller](#其余-feature-controller)
+- [推荐引擎](#推荐引擎)
+- [服务接口（data/services）](#服务接口dataservices)
+- [领域模型](#领域模型)
+- [共享 UI 基元（shared/ui）](#共享-ui-基元sharedui)
 
 ## 入口与启动
 
@@ -173,3 +186,11 @@ bootstrap 序列：
 | `SidePanelHost`（`side_panel_host.dart`） | 非模态侧栏宿主：只遮内容区，底栏侧栏仍可用 |
 | `TrackDetailSheet` + `track_fact*.dart` | 曲目详情面板与事实模型（三档呈现：行内图标 → 正在播放页图标+值 → 详情 chip） |
 | `FavoriteButton` | 红心控件（不是事实）；状态只来自 `FavoritesController` |
+
+## 相关文档
+
+- [整体架构](architecture.md) — 分层、状态归属与持久化地图
+- [主要模块职责](modules.md) — 这些类各自所属的 feature
+- [依赖关系](dependencies.md) — 主要调用链与第三方依赖
+- [智能歌词票池共识](https://github.com/pengtang1024/tune/blob/develop/docs/smart-lyrics.md) — `SmartLyricsService` 编排的管线
+- [启动恢复播放](https://github.com/pengtang1024/tune/blob/develop/docs/playback-session.md) — 会话与进度的存放口径
