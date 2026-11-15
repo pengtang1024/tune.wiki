@@ -126,9 +126,9 @@ service 不依赖 Riverpod，只编排 I/O；状态全在 controller。
 
 | 服务 | 接口 → 实现 | 职责 |
 | --- | --- | --- |
-| 音频播放 | `AudioPlayerService` → `JustAudioPlayerService` | 播放/暂停/跳转/音量/速度/事件流；Linux 走 media_kit + 系统 libmpv |
+| 音频播放 | `AudioPlayerService` → `JustAudioPlayerService` | 播放/暂停/跳转/音量/速度/事件流；Linux / Windows 都走 just_audio_media_kit（media_kit_libs_* + 系统 libmpv），主要依赖另有 SQLite（sqlite3 + sqlite3_flutter_libs）、audio_service、permission_handler、sherpa_onnx |
 | 音乐扫描 | `CrossPlatformMusicScanner`（`music_scanner_config.dart` 给配置） | 本地目录扫描、元数据读取（`audio_metadata_reader`，vendor 补丁防恶意帧） |
-| 音源适配 | `MusicSourceAdapter` × 31 个注册类型（30 个适配器文件）+ `MusicSourceService` 注册表 | 取歌、浏览流、播放地址刷新、歌词；注册表可注入 |
+| 音源适配 | `MusicSourceAdapter` × 30 个注册类型（30 个适配器文件）+ `MusicSourceService` 注册表 | 取歌、浏览流、播放地址刷新、歌词；注册表可注入 |
 | 持久化 | `PersistenceService` → `FilePersistenceService` | 一偏好一文件；旧 JSON 由 `LegacyPreferenceMigration` 迁移 |
 | 数据库 | `AppDatabase`（`database/`） | SQLite 表定义与读写：`songs`、`favorites`、`queue`、`queue_meta`、`listening_signals`、`smart_lyrics_*` |
 | 封面缓存 | `ArtworkCache` → `FileArtworkCache` | URL 稳定哈希落盘，只下载看得见的封面 |
@@ -142,7 +142,7 @@ service 不依赖 Riverpod，只编排 I/O；状态全在 controller。
 
 | 包 | 职责 |
 | --- | --- |
-| `shared/ui/`（30 个文件） | 跨 feature 复用 widget：曲目事实 chip（`track_fact*`、`meta_badge`）、提示层（`hint_layer`/`tune_tooltip`）、底部浮层（`compact_sheet`）、侧栏宿主（`side_panel_host`）、封面缩略图等；不含业务状态 |
+| `shared/ui/`（37 个文件） | 跨 feature 复用 widget：曲目事实 chip（`track_fact*`、`meta_badge`）、提示层（`hint_layer`/`tune_tooltip`）、底部浮层（`compact_sheet`）、侧栏宿主（`side_panel_host`）、封面缩略图等；不含业务状态 |
 | `shared/utils/` | 可读地址（去 `file://`、解码 `%20`）等 |
 | `core/l10n/` | `AppStrings` 单例、流派词典与标签、语言环境标签、本地化桥 |
 | `core/services/` | 窗口管理服务 |
