@@ -109,6 +109,6 @@ lib/
 | 参与前必须遵守的行为准则 | [CODE_OF_CONDUCT.md](https://github.com/pengtang1024/tune/blob/develop/CODE_OF_CONDUCT.md) |
 | 用不了、要排障（现象 → 原因 → 怎么确认 → 怎么处理） | [docs/troubleshooting.md](https://github.com/pengtang1024/tune/blob/develop/docs/troubleshooting.md) |
 
-自动化接触面在 `.github/`：`workflows/ci.yml` 跑 `./tool/check.sh --l10n`；issue 表单是
+自动化接触面在 `.github/`：`workflows/ci.yml` 跑 `./tool/check.sh --l10n --tools`；issue 表单是
 `ISSUE_TEMPLATE/bug_report.yml` 与 `feature_request.yml`；PR 模板在 `PULL_REQUEST_TEMPLATE.md`；
 `dependabot.yml` 每周一并一次依赖更新。提交信息格式 `type(scope): 中文说明`，一次提交只做一件事。
