@@ -106,6 +106,7 @@ lib/
 | 报安全漏洞（请走私密渠道） | [SECURITY.md](https://github.com/pengtang1024/tune/blob/develop/SECURITY.md) |
 | 提问、求助、提需求 | [SUPPORT.md](https://github.com/pengtang1024/tune/blob/develop/SUPPORT.md) |
 | 参与前必须遵守的行为准则 | [CODE_OF_CONDUCT.md](https://github.com/pengtang1024/tune/blob/develop/CODE_OF_CONDUCT.md) |
+| 用不了、要排障（现象 → 原因 → 怎么确认 → 怎么处理） | [docs/troubleshooting.md](https://github.com/pengtang1024/tune/blob/develop/docs/troubleshooting.md) |
 
 自动化接触面在 `.github/`：`workflows/ci.yml` 跑 `./tool/check.sh --l10n`；issue 表单是
 `ISSUE_TEMPLATE/bug_report.yml` 与 `feature_request.yml`；PR 模板在 `PULL_REQUEST_TEMPLATE.md`；
