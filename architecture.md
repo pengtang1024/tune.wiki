@@ -82,6 +82,8 @@ presentation → application → domain
 | 封面图 | `<音乐库>/.tune/artwork/<哈希前两位>/<哈希>.img` | `FileArtworkCache` |
 | 歌词 | 曲目目录内 `<歌名>.lrc` / `<歌名>.manual.lrc` / `<歌名>.smart.lrc` + `.smart.json` | `LyricsController` / `SmartLyricsService` → `LibraryPaths` |
 
+11 张表各自的列、约束与索引见主仓 [`docs/data-model.md`](https://github.com/pengtang1024/tune/blob/develop/docs/data-model.md)。
+
 要点：
 
 - **一偏好一文件**：两个进程同时开 app 各写各的，不会互相抹掉；旧的整份 JSON 由 `LegacyPreferenceMigration` 搬一次。
