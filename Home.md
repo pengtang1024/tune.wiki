@@ -35,6 +35,7 @@ flutter run -d linux
 | 报安全漏洞（请走私密渠道，不要开 issue） | [SECURITY.md](https://github.com/pengtang1024/tune/blob/develop/SECURITY.md) |
 | 提问、求助、提需求 | [SUPPORT.md](https://github.com/pengtang1024/tune/blob/develop/SUPPORT.md) |
 | 参与前必须遵守的行为准则 | [CODE_OF_CONDUCT.md](https://github.com/pengtang1024/tune/blob/develop/CODE_OF_CONDUCT.md) |
+| 想知道某份设计文档算不算规范、该不该读 | [docs/README.md](https://github.com/pengtang1024/tune/blob/develop/docs/README.md) |
 | 用不了、要排障（现象 → 原因 → 怎么确认 → 怎么处理） | [docs/troubleshooting.md](https://github.com/pengtang1024/tune/blob/develop/docs/troubleshooting.md) |
 | 自动化门禁 | [.github/workflows/ci.yml](https://github.com/pengtang1024/tune/blob/develop/.github/workflows/ci.yml) |
 

@@ -2,6 +2,7 @@
 
 > 本 wiki 是代码的结构化导览：帮读者快速定位「什么住在哪、谁拥有什么」。
 > 规则与设计决策的权威来源是根目录 `AGENTS.md` 与 `docs/`；本 wiki 只做地图，不复制规则原文。
+> 想知道某份设计文档该不该读、算不算规范，看 [`docs/README.md`](https://github.com/pengtang1024/tune/blob/develop/docs/README.md)（文档索引与状态约定）。
 
 ## 项目概述
 
