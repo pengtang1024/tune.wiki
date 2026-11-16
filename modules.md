@@ -136,7 +136,7 @@
 
 ## features/desktop —— 桌面集成
 
-`application/` 下是适配器集合（不持有播放状态）：桌面集成总装、窗口管理、托盘、MPRIS 映射、启动文件处理。详见 [architecture.md](architecture.md) 的「桌面集成架构」。
+`application/` 下是适配器集合（不持有播放状态）：桌面集成总装、窗口管理、托盘、MPRIS 映射、启动文件处理。详见 [architecture.md](https://github.com/pengtang1024/tune/blob/develop/architecture.md) 的「桌面集成架构」。
 
 ## 全局服务层（lib/data/services）
 
@@ -170,8 +170,8 @@ service 不依赖 Riverpod，只编排 I/O；状态全在 controller。
 
 ## 相关文档
 
-- [整体架构](architecture.md) — 分层、依赖方向与状态归属
-- [关键类与函数](key-classes.md) — 模块里 controller / service 的方法与字段
-- [依赖关系](dependencies.md) — 第三方依赖与主要调用链
-- [运行方式](getting-started.md) — 环境、构建与门禁
+- [整体架构](https://github.com/pengtang1024/tune/blob/develop/architecture.md) — 分层、依赖方向与状态归属
+- [关键类与函数](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) — 模块里 controller / service 的方法与字段
+- [依赖关系](https://github.com/pengtang1024/tune/blob/develop/dependencies.md) — 第三方依赖与主要调用链
+- [运行方式](https://github.com/pengtang1024/tune/blob/develop/getting-started.md) — 环境、构建与门禁
 - [架构契约](https://github.com/pengtang1024/tune/blob/develop/docs/architecture.md) — 加文件、放哪一层、能不能跨 feature 引用

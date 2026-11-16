@@ -143,8 +143,8 @@ presentation → application → domain
 
 ## 相关文档
 
-- [主要模块职责](modules.md) — 13 个 feature 与全局服务层各自住哪
-- [关键类与函数](key-classes.md) — 状态机、service 接口与领域模型
-- [依赖关系](dependencies.md) — 第三方依赖清单与主要调用链
+- [主要模块职责](https://github.com/pengtang1024/tune/blob/develop/modules.md) — 13 个 feature 与全局服务层各自住哪
+- [关键类与函数](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) — 状态机、service 接口与领域模型
+- [依赖关系](https://github.com/pengtang1024/tune/blob/develop/dependencies.md) — 第三方依赖清单与主要调用链
 - [架构契约](https://github.com/pengtang1024/tune/blob/develop/docs/architecture.md) — 本文导览的硬约束、扩展路径与数据模型入口
 - [性能诊断](https://github.com/pengtang1024/tune/blob/develop/docs/performance.md) — 重建风暴、性能预算与判据

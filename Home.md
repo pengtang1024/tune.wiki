@@ -13,12 +13,12 @@
 
 | 页面 | 内容 |
 | --- | --- |
-| [README.md](README.md) | 项目概述、一分钟速查、源码布局、核心设计决策 |
-| [architecture.md](architecture.md) | 分层与依赖方向、启动与播放链路、状态归属、持久化地图 |
-| [modules.md](modules.md) | 13 个 feature + 全局服务层 + shared/core 的职责 |
-| [key-classes.md](key-classes.md) | 关键类与函数：controller、service、domain 模型 |
-| [dependencies.md](dependencies.md) | 第三方依赖清单与内部依赖方向 |
-| [getting-started.md](getting-started.md) | 环境、启动、构建、门禁、打包发布 |
+| [README.md](https://github.com/pengtang1024/tune/blob/develop/README.md) | 项目概述、一分钟速查、源码布局、核心设计决策 |
+| [architecture.md](https://github.com/pengtang1024/tune/blob/develop/architecture.md) | 分层与依赖方向、启动与播放链路、状态归属、持久化地图 |
+| [modules.md](https://github.com/pengtang1024/tune/blob/develop/modules.md) | 13 个 feature + 全局服务层 + shared/core 的职责 |
+| [key-classes.md](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) | 关键类与函数：controller、service、domain 模型 |
+| [dependencies.md](https://github.com/pengtang1024/tune/blob/develop/dependencies.md) | 第三方依赖清单与内部依赖方向 |
+| [getting-started.md](https://github.com/pengtang1024/tune/blob/develop/getting-started.md) | 环境、启动、构建、门禁、打包发布 |
 
 ## 一分钟速查
 

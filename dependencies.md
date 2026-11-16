@@ -81,8 +81,8 @@ Desktop：PlaybackController ─→ DesktopIntegrationController ─→ MPRIS / 
 
 ## 相关文档
 
-- [整体架构](architecture.md) — 分层、依赖方向与状态归属
-- [关键类与函数](key-classes.md) — 这里列出的 service 接口细节
-- [主要模块职责](modules.md) — 全局服务层与各 feature 的落点
-- [运行方式](getting-started.md) — 环境、构建与提交前门禁
+- [整体架构](https://github.com/pengtang1024/tune/blob/develop/architecture.md) — 分层、依赖方向与状态归属
+- [关键类与函数](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) — 这里列出的 service 接口细节
+- [主要模块职责](https://github.com/pengtang1024/tune/blob/develop/modules.md) — 全局服务层与各 feature 的落点
+- [运行方式](https://github.com/pengtang1024/tune/blob/develop/getting-started.md) — 环境、构建与提交前门禁
 - [许可证边界](https://github.com/pengtang1024/tune/blob/develop/docs/licensing.md) — 依赖与第三方素材的声明口径
