@@ -8,7 +8,7 @@
 
 ## 项目概述
 
-**Tune** 是一款紧凑的本地与在线音乐播放器，当前版本 `1.34.3+59`（`Pocket`，2026-11-16）。
+**Tune** 是一款紧凑的本地与在线音乐播放器，当前版本 `1.35.0+60`（`Pocket`，2026-11-16）。
 
 - **技术栈**：Flutter 3 / Dart 3.8+ · Riverpod 2（StateNotifier/AsyncNotifier）· go_router · just_audio（Linux / Windows 都走 just_audio_media_kit + media_kit_libs_* + 系统 libmpv）· dio · SQLite（sqlite3 + sqlite3_flutter_libs）· gen-l10n；另有 audio_service、permission_handler、sherpa_onnx（Android 后台播放 / 运行时权限 / 本地 ASR）
 - **壳层形态**：左侧导航（发现 / 音乐库 / 喜欢 / 音源 / 设置）+ 右侧内容区 + 底部播放条；播放队列是从底栏或正在播放页打开的**非模态侧栏**，不注册路由
@@ -20,11 +20,11 @@
 
 | 文档 | 内容 |
 | --- | --- |
-| [architecture.md](https://github.com/pengtang1024/tune/blob/develop/architecture.md) | 整体架构：分层、依赖方向、状态归属、持久化地图 |
-| [modules.md](https://github.com/pengtang1024/tune/blob/develop/modules.md) | 主要模块职责：13 个 feature + 全局服务层 + shared/core |
-| [key-classes.md](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) | 关键类与函数说明：controller、service、domain 模型 |
-| [dependencies.md](https://github.com/pengtang1024/tune/blob/develop/dependencies.md) | 依赖关系：第三方依赖清单与内部依赖方向 |
-| [getting-started.md](https://github.com/pengtang1024/tune/blob/develop/getting-started.md) | 运行方式：环境、启动、构建、测试门禁、打包发布 |
+| [architecture.md](architecture.md) | 整体架构：分层、依赖方向、状态归属、持久化地图 |
+| [modules.md](modules.md) | 主要模块职责：13 个 feature + 全局服务层 + shared/core |
+| [key-classes.md](key-classes.md) | 关键类与函数说明：controller、service、domain 模型 |
+| [dependencies.md](dependencies.md) | 依赖关系：第三方依赖清单与内部依赖方向 |
+| [getting-started.md](getting-started.md) | 运行方式：环境、启动、构建、测试门禁、打包发布 |
 
 ## 一分钟速查
 
@@ -45,7 +45,7 @@ flutter run -d linux
 `flutter gen-l10n` 并提交产物。
 
 > 注意：工程路径含中文时，`flutter analyze` 需要一处 Flutter SDK 补丁，见
-> [getting-started.md](https://github.com/pengtang1024/tune/blob/develop/getting-started.md) 的「SDK 补丁」一节。
+> [getting-started.md](getting-started.md) 的「SDK 补丁」一节。
 
 ### 入口调用链
 

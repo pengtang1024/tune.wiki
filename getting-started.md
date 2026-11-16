@@ -121,8 +121,8 @@ flutter build linux --debug && ./linux/install-desktop-entry.sh  # 装 XDG 桌�
 
 ## 相关文档
 
-- [整体架构](https://github.com/pengtang1024/tune/blob/develop/architecture.md) — 分层、状态归属与持久化地图
-- [主要模块职责](https://github.com/pengtang1024/tune/blob/develop/modules.md) — 每个 feature 与全局服务层放什么
-- [依赖关系](https://github.com/pengtang1024/tune/blob/develop/dependencies.md) — 依赖清单与播放后端
-- [关键类与函数](https://github.com/pengtang1024/tune/blob/develop/key-classes.md) — 启动链上的关键类
+- [整体架构](architecture.md) — 分层、状态归属与持久化地图
+- [主要模块职责](modules.md) — 每个 feature 与全局服务层放什么
+- [依赖关系](dependencies.md) — 依赖清单与播放后端
+- [关键类与函数](key-classes.md) — 启动链上的关键类
 - [验证契约](https://github.com/pengtang1024/tune/blob/develop/docs/verification.md) — 门禁细节与测试布局
