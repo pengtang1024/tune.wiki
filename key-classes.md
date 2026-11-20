@@ -1,6 +1,6 @@
 # 关键类与函数
 
-> 状态：设计（已实施） · 适用版本 1.48.1 · 最后核对 2026-11-16
+> 状态：设计（已实施） · 适用版本 1.48.2 · 最后核对 2026-11-16
 >
 > 按「入口 → 状态机 → 服务接口 → 领域模型」组织。方法只列公开 API，完整签名以代码为准。
 
@@ -202,5 +202,5 @@ bootstrap 序列：
 - [整体架构](architecture.md) — 分层、状态归属与持久化地图
 - [主要模块职责](modules.md) — 这些类各自所属的 feature
 - [依赖关系](dependencies.md) — 主要调用链与第三方依赖
-- [智能歌词票池共识](../docs/smart-lyrics.md) — `SmartLyricsService` 编排的管线
-- [启动恢复播放](../docs/playback-session.md) — 会话与进度的存放口径
+- [智能歌词票池共识](https://github.com/pengtang1024/tune/blob/develop/docs/smart-lyrics.md) — `SmartLyricsService` 编排的管线
+- [启动恢复播放](https://github.com/pengtang1024/tune/blob/develop/docs/playback-session.md) — 会话与进度的存放口径

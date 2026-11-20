@@ -1,14 +1,14 @@
 # Tune Code Wiki
 
-> 状态：索引 · 适用版本 1.48.1 · 最后核对 2026-11-16
+> 状态：索引 · 适用版本 1.48.2 · 最后核对 2026-11-16
 >
 > 本 wiki 是代码的结构化导览：帮读者快速定位「什么住在哪、谁拥有什么」。
 > 规则与设计决策的权威来源是根目录 `AGENTS.md` 与 `docs/`；本 wiki 只做地图，不复制规则原文。
-> 想知道某份设计文档该不该读、算不算规范，看 [`docs/README.md`](../docs/README.md)（文档索引与状态约定）。
+> 想知道某份设计文档该不该读、算不算规范，看 [`docs/README.md`](https://github.com/pengtang1024/tune/blob/develop/docs/README.md)（文档索引与状态约定）。
 
 ## 项目概述
 
-**Tune** 是一款紧凑的本地与在线音乐播放器，当前版本 `1.48.1+98`（`Pocket`，2026-11-20）。
+**Tune** 是一款紧凑的本地与在线音乐播放器，当前版本 `1.48.2+99`（`Pocket`，2026-11-20）。
 
 - **技术栈**：Flutter 3 / Dart 3.8+ · Riverpod 3（StateNotifier 走 legacy 入口）· go_router · just_audio（Linux / Windows 都走 just_audio_media_kit + media_kit_libs_* + 系统 libmpv）· dio · SQLite（sqlite3 + sqlite3_flutter_libs）· gen-l10n；另有 audio_service、permission_handler、sherpa_onnx（Android 后台播放 / 运行时权限 / 本地 ASR）
 - **壳层形态**：左侧导航（发现 / 音乐库 / 喜欢 / 音源 / 设置）+ 右侧内容区 + 底部播放条；播放队列是从底栏或正在播放页打开的**非模态侧栏**，不注册路由
@@ -104,12 +104,12 @@ lib/
 
 | 要做的事 | 读哪份 |
 | --- | --- |
-| 开发环境、分支模型、门禁、提 PR | [CONTRIBUTING.md](../CONTRIBUTING.md) |
-| 谁负责、怎么决策、怎么发布 | [GOVERNANCE.md](../GOVERNANCE.md) |
-| 报安全漏洞（请走私密渠道） | [SECURITY.md](../SECURITY.md) |
-| 提问、求助、提需求 | [SUPPORT.md](../SUPPORT.md) |
-| 参与前必须遵守的行为准则 | [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) |
-| 用不了、要排障（现象 → 原因 → 怎么确认 → 怎么处理） | [docs/troubleshooting.md](../docs/troubleshooting.md) |
+| 开发环境、分支模型、门禁、提 PR | [CONTRIBUTING.md](https://github.com/pengtang1024/tune/blob/develop/CONTRIBUTING.md) |
+| 谁负责、怎么决策、怎么发布 | [GOVERNANCE.md](https://github.com/pengtang1024/tune/blob/develop/GOVERNANCE.md) |
+| 报安全漏洞（请走私密渠道） | [SECURITY.md](https://github.com/pengtang1024/tune/blob/develop/SECURITY.md) |
+| 提问、求助、提需求 | [SUPPORT.md](https://github.com/pengtang1024/tune/blob/develop/SUPPORT.md) |
+| 参与前必须遵守的行为准则 | [CODE_OF_CONDUCT.md](https://github.com/pengtang1024/tune/blob/develop/CODE_OF_CONDUCT.md) |
+| 用不了、要排障（现象 → 原因 → 怎么确认 → 怎么处理） | [docs/troubleshooting.md](https://github.com/pengtang1024/tune/blob/develop/docs/troubleshooting.md) |
 
 自动化接触面在 `.github/`：`workflows/ci.yml` 跑 `./tool/check.sh --l10n --tools --docs`；issue 表单是
 `ISSUE_TEMPLATE/bug_report.yml` 与 `feature_request.yml`；PR 模板在 `PULL_REQUEST_TEMPLATE.md`；

@@ -1,6 +1,6 @@
 # 依赖关系
 
-> 状态：设计（已实施） · 适用版本 1.48.1 · 最后核对 2026-11-20
+> 状态：设计（已实施） · 适用版本 1.48.2 · 最后核对 2026-11-20
 
 ## 内部依赖方向
 
@@ -85,4 +85,4 @@ Desktop：PlaybackController ─→ DesktopIntegrationController ─→ MPRIS / 
 - [关键类与函数](key-classes.md) — 这里列出的 service 接口细节
 - [主要模块职责](modules.md) — 全局服务层与各 feature 的落点
 - [运行方式](getting-started.md) — 环境、构建与提交前门禁
-- [许可证边界](../docs/licensing.md) — 依赖与第三方素材的声明口径
+- [许可证边界](https://github.com/pengtang1024/tune/blob/develop/docs/licensing.md) — 依赖与第三方素材的声明口径
