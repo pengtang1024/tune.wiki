@@ -1,6 +1,6 @@
 # 主要模块职责
 
-> 状态：设计（已实施） · 适用版本 1.48.0 · 最后核对 2026-11-16
+> 状态：设计（已实施） · 适用版本 1.48.1 · 最后核对 2026-11-16
 >
 > 按 `lib/` 下的包逐一说明。每个 feature 内部都按 `domain → application → data → presentation` 分层。
 
@@ -176,4 +176,4 @@ service 不依赖 Riverpod，只编排 I/O；状态全在 controller。
 - [关键类与函数](key-classes.md) — 模块里 controller / service 的方法与字段
 - [依赖关系](dependencies.md) — 第三方依赖与主要调用链
 - [运行方式](getting-started.md) — 环境、构建与门禁
-- [架构契约](https://github.com/pengtang1024/tune/blob/develop/docs/architecture.md) — 加文件、放哪一层、能不能跨 feature 引用
+- [架构契约](../docs/architecture.md) — 加文件、放哪一层、能不能跨 feature 引用

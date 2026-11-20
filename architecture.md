@@ -1,6 +1,6 @@
 # 整体架构
 
-> 状态：设计（已实施） · 适用版本 1.48.0 · 最后核对 2026-11-16
+> 状态：设计（已实施） · 适用版本 1.48.1 · 最后核对 2026-11-16
 >
 > 本文是 `docs/architecture.md` 的导览版；硬约束与扩展步骤以那份为准。
 
@@ -94,7 +94,7 @@ presentation → application → domain
 | 封面图 | `<音乐库>/.tune/artwork/<哈希前两位>/<哈希>.img` | `FileArtworkCache` |
 | 歌词 | 曲目目录内 `<歌名>.lrc` / `<歌名>.manual.lrc` / `<歌名>.smart.lrc` + `.smart.json` | `LyricsController` / `SmartLyricsService` → `LibraryPaths` |
 
-11 张表各自的列、约束与索引见主仓 [`docs/data-model.md`](https://github.com/pengtang1024/tune/blob/develop/docs/data-model.md)。
+11 张表各自的列、约束与索引见主仓 [`docs/data-model.md`](../docs/data-model.md)。
 
 要点：
 
@@ -146,5 +146,5 @@ presentation → application → domain
 - [主要模块职责](modules.md) — 13 个 feature 与全局服务层各自住哪
 - [关键类与函数](key-classes.md) — 状态机、service 接口与领域模型
 - [依赖关系](dependencies.md) — 第三方依赖清单与主要调用链
-- [架构契约](https://github.com/pengtang1024/tune/blob/develop/docs/architecture.md) — 本文导览的硬约束、扩展路径与数据模型入口
-- [性能诊断](https://github.com/pengtang1024/tune/blob/develop/docs/performance.md) — 重建风暴、性能预算与判据
+- [架构契约](../docs/architecture.md) — 本文导览的硬约束、扩展路径与数据模型入口
+- [性能诊断](../docs/performance.md) — 重建风暴、性能预算与判据

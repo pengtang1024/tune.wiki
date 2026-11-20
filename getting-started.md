@@ -1,6 +1,6 @@
 # 运行方式
 
-> 状态：设计（已实施） · 适用版本 1.48.0 · 最后核对 2026-11-16
+> 状态：设计（已实施） · 适用版本 1.48.1 · 最后核对 2026-11-16
 
 ## 目录
 
@@ -125,4 +125,4 @@ flutter build linux --debug && ./linux/install-desktop-entry.sh  # 装 XDG 桌�
 - [主要模块职责](modules.md) — 每个 feature 与全局服务层放什么
 - [依赖关系](dependencies.md) — 依赖清单与播放后端
 - [关键类与函数](key-classes.md) — 启动链上的关键类
-- [验证契约](https://github.com/pengtang1024/tune/blob/develop/docs/verification.md) — 门禁细节与测试布局
+- [验证契约](../docs/verification.md) — 门禁细节与测试布局
